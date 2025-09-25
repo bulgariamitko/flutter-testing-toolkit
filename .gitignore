@@ -1,0 +1,31 @@
+# Ignore all directories/folders
+*/
+
+# Allow specific files in root directory only
+!*.sh
+!*.md
+!LICENSE
+!.gitignore
+
+# Ignore common temporary files
+.DS_Store
+Thumbs.db
+*.tmp
+*.temp
+*.log
+
+# Ignore IDE/editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Ignore OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Desktop.ini
